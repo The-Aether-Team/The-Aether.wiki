@@ -1,4 +1,4 @@
-Interested in helping test Aether 1 for 1.16 or just want to check in on development progress? Our projects are now auto-building via CircleCI!
+Interested in helping test the Aether for 1.16 or just want to check in on development progress? Our projects are now auto-building via CircleCI!
 
 While our stable release builds will always be published on Curseforge, you can access immediate changes via the artefacts page of the latest commit.
 
@@ -9,4 +9,4 @@ While our stable release builds will always be published on Curseforge, you can 
 - On the build page, the artefacts tab will have the compiled jar file inside to download.
 - Once the jar is downloaded, it can be ran like any other mod, just make sure to also install Curios as a dependency along with it.
 
-We don't offer immediate support for CircleCI builds but if you find an issue you can report it to our Github page at: https://github.com/Gilded-Games/
+We don't offer immediate support for CircleCI builds but if you find an issue you can report it to the issue tracker.
