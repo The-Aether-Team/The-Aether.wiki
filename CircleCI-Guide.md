@@ -2,7 +2,6 @@
 > - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether
 > - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
 > - https://app.circleci.com/pipelines/github/Gilded-Games
-
 > Or try logging into here first with a GitHub account before choosing any of the links: https://circleci.com/vcs-authorize/
 
 Interested in helping test the Aether for 1.16 or just want to check in on development progress? Our projects are now auto-building via CircleCI!
