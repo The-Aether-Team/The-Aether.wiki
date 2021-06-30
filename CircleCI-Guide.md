@@ -1,7 +1,7 @@
 > **Note: If the main link provided gives an error page, try these links instead:**
-- https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether
-- https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
-- https://app.circleci.com/pipelines/github/Gilded-Games
+> - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether
+> - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
+> - https://app.circleci.com/pipelines/github/Gilded-Games
 
 Interested in helping test the Aether for 1.16 or just want to check in on development progress? Our projects are now auto-building via CircleCI!
 
