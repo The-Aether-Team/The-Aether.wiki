@@ -1,5 +1,5 @@
 > **Note: If the main link provided gives an error page, try these links instead:**
-> - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether
+> - https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
 > - https://app.circleci.com/pipelines/github/Gilded-Games
 > - https://app.circleci.com/projects/project-dashboard/github/Gilded-Games/
 > - Or try logging into here first with a GitHub account before choosing any of the links: https://circleci.com/vcs-authorize/
@@ -8,7 +8,7 @@ Interested in helping test the Aether for 1.16 or just want to check in on devel
 
 While our stable release builds will always be published on Curseforge, you can access immediate changes via the artefacts page of the latest commit.
 
-- Navigate to https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
+- Navigate to https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether
 - Login to the site through GitHub as prompted; if you don't already have GitHub you will have to create an account. This will bring you to the project's "pipeline" page.
 - In this pipeline page there is a list of recent commits, with the topmost one being the latest. At the bottom of the commit, the word "build" can be found with a checkmark next to it. Clicking this will take you to the build page of the commit.
 - On the build page, the artefacts tab will have the compiled jar file inside to download.
