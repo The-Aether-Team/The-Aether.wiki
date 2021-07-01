@@ -9,8 +9,7 @@ Interested in helping test the Aether for 1.16 or just want to check in on devel
 While our stable release builds will always be published on Curseforge, you can access immediate changes via the artefacts page of the latest commit.
 
 - Navigate to https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether?branch=1.16
-- Login to the site through GitHub as prompted; if you don't already have GitHub you will have to create an account (however you may not have immediate access to the builds, there seems to be a potential bug with new users' ability to view them).
-- Click on one of the project repos in the page, this will bring you to the project's "pipeline" page.
+- Login to the site through GitHub as prompted; if you don't already have GitHub you will have to create an account. This will bring you to the project's "pipeline" page.
 - In this pipeline page there is a list of recent commits, with the topmost one being the latest. At the bottom of the commit, the word "build" can be found with a checkmark next to it. Clicking this will take you to the build page of the commit.
 - On the build page, the artefacts tab will have the compiled jar file inside to download.
 - Once the jar is downloaded, it can be ran like any other mod, just make sure to also install Curios as a dependency along with it.
