@@ -16,7 +16,7 @@ While our stable release builds will always be published on Curseforge, you can 
 ![Step 3](https://i.imgur.com/iz1x0pE.png)
 - On the build page, the artefacts tab will have the compiled jar file inside to download.
 ![Step 4](https://i.imgur.com/dfkYXan.png)
-![Step 5](https://i.imgur.com/FZd5xCz.png)
 - Once the jar is downloaded, it can be ran like any other mod, just make sure to also install Curios as a dependency along with it.
+![Step 5](https://i.imgur.com/FZd5xCz.png)
 
 We don't offer immediate support for CircleCI builds, but if you find an issue you can report it to the issue tracker.
