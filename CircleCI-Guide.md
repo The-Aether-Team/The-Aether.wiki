@@ -8,7 +8,7 @@ Interested in helping test the Aether port or just want to check in on developme
 
 While our stable release builds will always be published on Curseforge, you can access immediate changes via the artefacts page of the latest commit.
 
-- Navigate to https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether. It will bring you to the pipeline page where there is a list of recent commits, with the topmost one being the latest. At the bottom of the commit, there will be a "Jobs" dropdown, and clicking it will display a word "build" with a checkmark next to it. Clicking this will take you to the build page of the commit.
+- Navigate to https://app.circleci.com/pipelines/github/Gilded-Games/The-Aether (you may be asked to log in first). It will bring you to the pipeline page where there is a list of recent commits, with the topmost one being the latest. At the bottom of the commit, there will be a "Jobs" dropdown, and clicking it will display a word "build" with a checkmark next to it. Clicking this will take you to the build page of the commit.
 
 ![Step 1](https://i.imgur.com/iz1x0pE.png)
 - On the build page, the artefacts tab will have the compiled jar file inside to download.
