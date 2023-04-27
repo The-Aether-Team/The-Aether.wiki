@@ -1,3 +1,5 @@
+## Repairing
+
 ## Enchanting
 
 ## Freezing
