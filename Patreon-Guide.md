@@ -1,4 +1,4 @@
-> Note: At the moment, this feature is only available for testing on builds from the `feat/bconlon/patreon-gui` and on ANTS (the Aether Nightly Testing Server). It is not yet available on any publicly released beta builds. For information on how to download testing builds, check out our [CircleCI Guide](https://github.com/The-Aether-Team/The-Aether/wiki/CircleCI-Guide).
+> Note: At the moment, this feature is only available for testing on builds from the `feat/bconlon/patreon-gui` GitHub branch and on ANTS (the Aether Nightly Testing Server). It is not yet available on any publicly released beta builds. For information on how to download testing builds, check out our [CircleCI Guide](https://github.com/The-Aether-Team/The-Aether/wiki/CircleCI-Guide).
 
 If you have recently donated to The Aether Team and are looking to get your Patreon benefits for The Aether, you can do this by connecting your account in-game using our perks system!
 
